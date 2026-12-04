@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "updated": "2026-12-04",
+  "tracks": {
+    "lobby": {
+      "file": "lobby-1.ogg",
+      "bytes": 1134824,
+      "title": "Jazz R&B PL_1 / Sunny Side Up"
+    },
+    "battle": {
+      "file": "battle-1.ogg",
+      "bytes": 866694,
+      "title": "edm / 01_Rise and Shine"
+    },
+    "xmas-lobby": {
+      "file": "xmas-lobby-1.ogg",
+      "bytes": 805938,
+      "title": "Christmas carol PL / Blessings of Christmas"
+    },
+    "xmas-battle": {
+      "file": "xmas-battle-1.ogg",
+      "bytes": 904018,
+      "title": "Christmas carol PL / Jingle Joy"
+    }
+  }
+}
