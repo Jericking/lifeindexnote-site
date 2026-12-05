@@ -13,14 +13,16 @@
       "title": "edm / 01_Rise and Shine"
     },
     "xmas-lobby": {
-      "file": "xmas-lobby-2.ogg",
-      "bytes": 536133,
-      "title": "Suno Sounds 루프 / 크리스마스로비 A01·B01·B02·A02"
+      "file": "xmas-lobby-3.ogg",
+      "bytes": 851389,
+      "loop": true,
+      "title": "Jingle Bells (J. L. Pierpont, 1857) 라운지 편곡 / FluidR3_GM"
     },
     "xmas-battle": {
       "file": "xmas-battle-2.ogg",
       "bytes": 422352,
-      "title": "Suno Sounds 루프 / 크리스마스전투 A01·B01·A02"
+      "title": "Suno Sounds 루프 / 크리스마스전투 A01·B01·A02",
+      "loop": true
     }
   }
 }
